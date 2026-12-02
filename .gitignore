@@ -1,0 +1,11 @@
+# Caché y archivos generados por Simulink
+slprj/
+*.slxc
+
+# Audios del proyecto "Ondas de una canción":
+# la canción tiene derechos de autor (Nintendo) y los .wav derivados pesan mucho
+Teoria/Ondas_De_Una_Cancion/*.wav
+Teoria/Ondas_De_Una_Cancion/*.mp3
+
+# Firmware de MicroPython para ESP32 (se descarga de micropython.org)
+*.bin
